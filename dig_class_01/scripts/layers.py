@@ -40,9 +40,10 @@ class DenseLayer_v4:
 2. layer_backprop
 
 class DenseLayer_v5:
-1. layer_debug_fwd
-2. layer_forward
-3. layer_output
+1. layer_forward
+2. layer_fwd_debug
+3. design_douts_by_dins
+4. layer_backprop
 
 Contains the following functions
 1. compare_with_numerical_gradient
